@@ -1,16 +1,18 @@
-## Hi there 👋
+## Hi, I'm Ran 👋
 
-<!--
-**RanAvishid/RanAvishid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student (Final Year) seeking a Student QA / Junior QA position.
 
-Here are some ideas to get you started:
+### 🔧 Skills & Tools
+- Manual Testing, Test Scenarios, Bug Reporting
+- Selenium WebDriver (Python)
+- REST API Testing (Postman)
+- JavaScript, HTML, CSS
+- Git, GitHub, Linux
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📂 Featured Projects
+- 🧪 Selenium QA Automation Project
+- 🌐 Campscape – Full-Stack Web Application
+
+📫 Contact:
+- Email: ranavishid26@gmail.com
+- LinkedIn: linkedin.com/in/ranavishid
